@@ -1,0 +1,367 @@
+
+/* ==========================
+   RESET
+========================== */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==========================
+   VARIÁVEIS
+========================== */
+
+:root {
+
+    /* Cores */
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+
+    --secondary: #64748b;
+
+    --success: #16a34a;
+    --warning: #f59e0b;
+    --danger: #dc2626;
+
+    --white: #ffffff;
+    --black: #000000;
+
+    --gray-100: #f8fafc;
+    --gray-200: #e2e8f0;
+    --gray-300: #cbd5e1;
+    --gray-500: #64748b;
+    --gray-700: #334155;
+    --gray-900: #0f172a;
+
+    /* Tipografia */
+    --font-family: Arial, Helvetica, sans-serif;
+
+    /* Espaçamentos */
+    --spacing-xs: .25rem;
+    --spacing-sm: .5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 2rem;
+    --spacing-xl: 4rem;
+
+    /* Bordas */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 16px;
+
+    /* Sombras */
+    --shadow-sm: 0 2px 6px rgba(0,0,0,.08);
+    --shadow-md: 0 4px 12px rgba(0,0,0,.12);
+    --shadow-lg: 0 8px 24px rgba(0,0,0,.18);
+
+}
+
+/* ==========================
+   HTML / BODY
+========================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family: var(--font-family);
+    font-size: 16px;
+    line-height: 1.5;
+
+    background: var(--gray-100);
+    color: var(--gray-900);
+
+    min-height: 100vh;
+
+    -webkit-font-smoothing: antialiased;
+
+}
+
+/* ==========================
+   TIPOGRAFIA
+========================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    line-height: 1.2;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+
+    color: inherit;
+    text-decoration: none;
+
+    transition: .3s;
+
+}
+
+a:hover{
+    opacity: .8;
+}
+
+/* ==========================
+   LISTAS
+========================== */
+
+ul,
+ol {
+    list-style: none;
+}
+
+/* ==========================
+   IMAGENS
+========================== */
+
+img,
+picture {
+
+    max-width: 100%;
+    display: block;
+
+}
+
+/* ==========================
+   FORMULÁRIOS
+========================== */
+
+input,
+button,
+textarea,
+select {
+
+    font: inherit;
+
+}
+
+button {
+
+    cursor: pointer;
+    border: none;
+
+}
+
+input,
+textarea,
+select {
+
+    outline: none;
+
+}
+
+/* ==========================
+   TABELAS
+========================== */
+
+table {
+
+    border-collapse: collapse;
+    width: 100%;
+
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+.container{
+
+    width: min(1200px, 90%);
+    margin-inline: auto;
+
+}
+
+/* ==========================
+   UTILITÁRIOS FLEX
+========================== */
+
+.flex{
+    display:flex;
+}
+
+.flex-column{
+    display:flex;
+    flex-direction:column;
+}
+
+.justify-center{
+    justify-content:center;
+}
+
+.justify-between{
+    justify-content:space-between;
+}
+
+.align-center{
+    align-items:center;
+}
+
+.center{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.gap-sm{
+    gap:.5rem;
+}
+
+.gap-md{
+    gap:1rem;
+}
+
+.gap-lg{
+    gap:2rem;
+}
+
+/* ==========================
+   GRID
+========================== */
+
+.grid{
+    display:grid;
+}
+
+.grid-2{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:2rem;
+}
+
+.grid-3{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:2rem;
+}
+
+.grid-4{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:2rem;
+}
+
+/* ==========================
+   ESPAÇAMENTOS
+========================== */
+
+.mt-sm{margin-top:.5rem;}
+.mt-md{margin-top:1rem;}
+.mt-lg{margin-top:2rem;}
+
+.mb-sm{margin-bottom:.5rem;}
+.mb-md{margin-bottom:1rem;}
+.mb-lg{margin-bottom:2rem;}
+
+.pt-sm{padding-top:.5rem;}
+.pt-md{padding-top:1rem;}
+.pt-lg{padding-top:2rem;}
+
+.pb-sm{padding-bottom:.5rem;}
+.pb-md{padding-bottom:1rem;}
+.pb-lg{padding-bottom:2rem;}
+
+/* ==========================
+   BOTÃO PADRÃO
+========================== */
+
+.btn{
+
+    display:inline-block;
+
+    padding:.75rem 1.5rem;
+
+    background:var(--primary);
+    color:var(--white);
+
+    border-radius:var(--radius-md);
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:var(--primary-dark);
+
+}
+
+/* ==========================
+   CARD
+========================== */
+
+.card{
+
+    background:var(--white);
+
+    padding:1.5rem;
+
+    border-radius:var(--radius-md);
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+/* ==========================
+   HELPERS
+========================== */
+
+.hidden{
+    display:none;
+}
+
+.text-center{
+    text-align:center;
+}
+
+.w-100{
+    width:100%;
+}
+
+/* ==========================
+   RESPONSIVIDADE
+========================== */
+
+/* Tablets */
+
+@media (max-width:768px){
+
+    .grid-2,
+    .grid-3,
+    .grid-4{
+        grid-template-columns:1fr;
+    }
+
+    .container{
+        width:95%;
+    }
+
+}
+
+/* Celulares */
+
+@media (max-width:480px){
+
+    body{
+        font-size:15px;
+    }
+
+    .btn{
+        width:100%;
+        text-align:center;
+    }
+
+}
